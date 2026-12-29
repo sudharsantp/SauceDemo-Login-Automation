@@ -1,0 +1,14 @@
+{
+  "name": "saucedemo-login-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shramii QA assignment Task 6: Sauce Demo login automation",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
